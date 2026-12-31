@@ -1,8 +1,8 @@
-/* *{ margin: 0px;
-padding: 0px;} */
+*{ margin: 0px;
+padding: 0px;}
 body {
     background-color:#bfffde;
-    margin: 0px;padding: 0px;
+    margin: 20px;padding: 20px;
 }
 h1 {
     color: #b2ff53;
